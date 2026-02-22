@@ -64,7 +64,7 @@ export function StatsSection() {
         {/* Badge */}
         <div className="flex justify-center mb-6">
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-sm text-muted-foreground shadow-sm">
-            <CheckCircle className="h-4 w-4 text-accent" />
+            <CheckCircle className="h-4 w-4 text-chart-2" />
             Trusted by logistics professionals
           </div>
         </div>
@@ -73,7 +73,7 @@ export function StatsSection() {
         <h2 className="text-3xl font-bold text-center leading-tight tracking-tight text-foreground sm:text-4xl lg:text-5xl max-w-3xl mx-auto text-balance" style={{ fontFamily: "var(--font-heading)" }}>
           {'Powering Smarter '}
           <span className="inline-flex align-middle">
-            <span className="inline-flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-accent text-accent-foreground text-sm">
+            <span className="inline-flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-chart-2 text-background text-sm">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
             </span>
           </span>

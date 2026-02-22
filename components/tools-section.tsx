@@ -57,7 +57,7 @@ export function ToolsSection() {
                 <p className="text-sm text-muted-foreground mt-3 leading-relaxed flex-1">
                   {feature.desc}
                 </p>
-                <Button className="mt-5 bg-accent text-accent-foreground rounded-full px-5 h-9 text-xs font-medium w-fit shadow-sm hover:bg-accent/90">
+                <Button className="mt-5 bg-primary text-primary-foreground rounded-full px-5 h-9 text-xs font-medium w-fit shadow-sm hover:bg-primary/90">
                   View Details <ArrowRight className="h-3.5 w-3.5 ml-1" />
                 </Button>
               </div>
@@ -87,7 +87,7 @@ export function ToolsSection() {
                   <div className="flex gap-3">
                     <div className="w-20 flex-shrink-0">
                       {["Dashboard", "My Portfolio", "Market", "Stacking"].map((item, i) => (
-                        <div key={item} className={`text-[8px] py-1 px-1.5 rounded ${i === 2 ? "bg-accent/10 text-accent font-medium" : "text-muted-foreground"}`}>
+                        <div key={item} className={`text-[8px] py-1 px-1.5 rounded ${i === 2 ? "bg-chart-2/10 text-chart-2 font-medium" : "text-muted-foreground"}`}>
                           {item}
                         </div>
                       ))}
@@ -104,12 +104,12 @@ export function ToolsSection() {
                         <div className="text-sm font-bold text-foreground">$94,327.53 <span className="text-[10px] text-green-500">5.67%</span></div>
                       </div>
                       {/* Mini chart */}
-                      <div className="h-28 bg-gradient-to-b from-accent/5 to-transparent rounded-lg border border-border p-2 relative">
+                      <div className="h-28 bg-gradient-to-b from-chart-2/5 to-transparent rounded-lg border border-border p-2 relative">
                         <svg viewBox="0 0 200 80" className="w-full h-full" preserveAspectRatio="none">
                           <polyline
                             points="0,60 20,55 40,50 60,45 80,40 100,42 120,35 140,30 160,25 180,20 200,15"
                             fill="none"
-                            stroke="oklch(0.55 0.15 260)"
+                            stroke="oklch(0.62 0.19 260)"
                             strokeWidth="2"
                           />
                           <polyline
@@ -119,8 +119,8 @@ export function ToolsSection() {
                           />
                           <defs>
                             <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
-                              <stop offset="0%" stopColor="oklch(0.55 0.15 260)" />
-                              <stop offset="100%" stopColor="oklch(0.55 0.15 260)" stopOpacity="0" />
+                              <stop offset="0%" stopColor="oklch(0.62 0.19 260)" />
+                              <stop offset="100%" stopColor="oklch(0.62 0.19 260)" stopOpacity="0" />
                             </linearGradient>
                           </defs>
                         </svg>

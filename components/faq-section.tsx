@@ -56,7 +56,7 @@ export function FAQSection() {
                 <polyline
                   points="0,350 40,340 80,330 120,280 160,260 200,250 240,200 280,180 320,160 360,140 400,100"
                   fill="none"
-                  stroke="oklch(0.55 0.15 260)"
+                  stroke="oklch(0.62 0.19 260)"
                   strokeWidth="2.5"
                   strokeDasharray="6 3"
                   opacity="0.6"

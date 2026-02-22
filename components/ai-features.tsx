@@ -14,7 +14,7 @@ export function AIFeaturesSection() {
       </div>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Badge */}
-        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent/20 bg-accent/5 px-4 py-1.5 text-sm text-accent font-medium">
+        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-chart-2/20 bg-chart-2/5 px-4 py-1.5 text-sm text-chart-2 font-medium">
           <Sparkles className="h-4 w-4" />
           New AI Features
         </div>
@@ -81,7 +81,7 @@ export function AIFeaturesSection() {
               <div className="flex items-center justify-center py-4">
                 <div className="relative h-24 w-24">
                   <svg viewBox="0 0 36 36" className="h-full w-full -rotate-90">
-                    <circle cx="18" cy="18" r="14" fill="none" stroke="oklch(0.91 0.01 240)" strokeWidth="4" />
+                    <circle cx="18" cy="18" r="14" fill="none" stroke="oklch(0.922 0 0)" strokeWidth="4" />
                     <circle
                       cx="18" cy="18" r="14" fill="none"
                       stroke="oklch(0.72 0.17 145)"
@@ -141,7 +141,7 @@ export function AIFeaturesSection() {
                   </div>
                 </div>
                 {/* BTC */}
-                <div className="flex items-center justify-between rounded-lg bg-accent/10 border border-accent/20 px-3 py-2">
+                  <div className="flex items-center justify-between rounded-lg bg-chart-2/10 border border-chart-2/20 px-3 py-2">
                   <div className="flex items-center gap-2">
                     <div className="h-6 w-6 rounded-full bg-orange-400/10 flex items-center justify-center">
                       <span className="text-[10px] font-bold text-orange-500">B</span>

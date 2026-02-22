@@ -34,7 +34,7 @@ export function HeroSection() {
 
           {/* CTAs */}
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <Button className="bg-accent text-accent-foreground rounded-full px-6 h-11 text-sm font-medium shadow-lg shadow-accent/25 hover:bg-accent/90">
+            <Button className="bg-primary text-primary-foreground rounded-full px-6 h-11 text-sm font-medium shadow-lg shadow-primary/25 hover:bg-primary/90">
               Start your Trial <ArrowRight className="h-4 w-4 ml-1" />
             </Button>
             <Button variant="outline" className="rounded-full px-6 h-11 text-sm font-medium border-border text-foreground bg-card">
@@ -60,8 +60,8 @@ function DashboardMockup() {
       {/* Sidebar */}
       <div className="hidden sm:flex w-48 flex-col border-r border-border bg-card p-4">
         <div className="flex items-center gap-2 mb-6">
-          <div className="h-6 w-6 rounded-md bg-accent flex items-center justify-center">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" className="text-accent-foreground">
+          <div className="h-6 w-6 rounded-md bg-primary flex items-center justify-center">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" className="text-primary-foreground">
               <circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="2" />
             </svg>
           </div>
@@ -71,9 +71,9 @@ function DashboardMockup() {
         {["Dashboard", "My Portfolio", "Market", "Stacking"].map((item, i) => (
           <div
             key={item}
-            className={`flex items-center gap-2 px-2 py-1.5 rounded-md text-xs mb-0.5 ${i === 0 ? "bg-accent/10 text-accent font-medium" : "text-muted-foreground"}`}
+            className={`flex items-center gap-2 px-2 py-1.5 rounded-md text-xs mb-0.5 ${i === 0 ? "bg-chart-2/10 text-chart-2 font-medium" : "text-muted-foreground"}`}
           >
-            <div className={`w-1 h-1 rounded-full ${i === 0 ? "bg-accent" : "bg-muted-foreground/30"}`} />
+            <div className={`w-1 h-1 rounded-full ${i === 0 ? "bg-chart-2" : "bg-muted-foreground/30"}`} />
             {item}
           </div>
         ))}
@@ -100,10 +100,10 @@ function DashboardMockup() {
         </div>
 
         {/* Banner */}
-        <div className="rounded-lg bg-gradient-to-r from-accent/10 to-accent/5 border border-accent/20 p-3 mb-4">
-          <div className="flex items-center gap-3">
-            <div className="h-8 w-8 rounded-full bg-accent/20 flex items-center justify-center">
-              <div className="h-4 w-4 rounded-full bg-accent" />
+          <div className="rounded-lg bg-gradient-to-r from-chart-2/10 to-chart-2/5 border border-chart-2/20 p-3 mb-4">
+            <div className="flex items-center gap-3">
+              <div className="h-8 w-8 rounded-full bg-chart-2/20 flex items-center justify-center">
+                <div className="h-4 w-4 rounded-full bg-chart-2" />
             </div>
             <div>
               <div className="text-xs font-medium text-foreground">Exciting Update on December 2024!</div>
@@ -117,7 +117,7 @@ function DashboardMockup() {
           {/* My Balance */}
           <div className="rounded-lg border border-border p-3">
             <div className="flex items-center gap-1 mb-2">
-              <div className="w-1.5 h-1.5 rounded-full bg-accent" />
+              <div className="w-1.5 h-1.5 rounded-full bg-chart-2" />
               <span className="text-[10px] text-muted-foreground">My Balance</span>
             </div>
             <div className="text-lg font-bold text-foreground">$9,882.38</div>
@@ -125,7 +125,7 @@ function DashboardMockup() {
             {/* Mini chart */}
             <div className="mt-2 h-10 flex items-end gap-0.5">
               {[40, 55, 35, 60, 45, 70, 50, 65, 75, 55, 80, 60].map((h, i) => (
-                <div key={i} className="flex-1 rounded-sm bg-accent/30" style={{ height: `${h}%` }} />
+                <div key={i} className="flex-1 rounded-sm bg-chart-2/30" style={{ height: `${h}%` }} />
               ))}
             </div>
           </div>
@@ -184,13 +184,13 @@ function DashboardMockup() {
                   <path
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
                     fill="none"
-                    stroke="oklch(0.91 0.01 240)"
+                    stroke="oklch(0.922 0 0)"
                     strokeWidth="3"
                   />
                   <path
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
                     fill="none"
-                    stroke="oklch(0.55 0.15 260)"
+                    stroke="oklch(0.62 0.19 260)"
                     strokeWidth="3"
                     strokeDasharray="43, 100"
                   />

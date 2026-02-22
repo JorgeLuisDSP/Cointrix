@@ -12,7 +12,7 @@ export function CTASection() {
             className="absolute inset-0 w-full h-full object-cover"
           />
           {/* Blue tint overlay */}
-          <div className="absolute inset-0 bg-accent/70" />
+          <div className="absolute inset-0 bg-primary/85" />
 
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 min-h-[400px]">
             {/* Left: Laptop image */}
@@ -28,10 +28,10 @@ export function CTASection() {
 
             {/* Right: Content */}
             <div className="flex flex-col justify-center p-8 lg:p-12">
-              <h2 className="text-3xl font-bold text-accent-foreground leading-tight sm:text-4xl text-balance" style={{ fontFamily: "var(--font-heading)" }}>
+              <h2 className="text-3xl font-bold text-primary-foreground leading-tight sm:text-4xl text-balance" style={{ fontFamily: "var(--font-heading)" }}>
                 Maximize Insights Grow Wealth
               </h2>
-              <p className="mt-4 text-sm text-accent-foreground/80 leading-relaxed max-w-md">
+              <p className="mt-4 text-sm text-primary-foreground/80 leading-relaxed max-w-md">
                 Upgrade Your Investment Strategy Today! Track Assets, Forecast Trends, and Make Smarter Moves with Our AI-Powered Dashboard.
               </p>
               <div className="mt-8">

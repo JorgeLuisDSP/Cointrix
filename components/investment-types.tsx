@@ -61,7 +61,7 @@ export function InvestmentTypesSection() {
 
         {/* CTA */}
         <div className="mt-8 flex justify-center">
-          <Button className="bg-accent text-accent-foreground rounded-full px-6 h-11 text-sm font-medium shadow-lg shadow-accent/25 hover:bg-accent/90">
+          <Button className="bg-primary text-primary-foreground rounded-full px-6 h-11 text-sm font-medium shadow-lg shadow-primary/25 hover:bg-primary/90">
             View more markets <LayoutGrid className="h-4 w-4 ml-1.5" />
           </Button>
         </div>
